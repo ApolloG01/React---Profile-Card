@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/React---Profile-Card/static/css/main.c3258e33.css",
+    "main.js": "/React---Profile-Card/static/js/main.2b2fa713.js",
+    "index.html": "/React---Profile-Card/index.html",
+    "main.c3258e33.css.map": "/React---Profile-Card/static/css/main.c3258e33.css.map",
+    "main.2b2fa713.js.map": "/React---Profile-Card/static/js/main.2b2fa713.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c3258e33.css",
+    "static/js/main.2b2fa713.js"
+  ]
+}
